@@ -40,12 +40,12 @@
             <div class="relative flex w-full flex-1 flex-col p-5 sm:p-8 lg:w-1/2">
                 <!-- Pojok Kiri Atas: 2 Logo Kecil Berdampingan (Ukuran Sama Client-Side) -->
                 <div class="flex items-center gap-3">
-                    <img src="{{ asset('storage/logo_text.webp') }}" alt="Logo UMS"
+                    <img src="{{ asset('images/dkpti/logo_text.webp') }}" alt="Logo UMS"
                         class="h-8 sm:h-9 w-auto object-contain" />
                     <span class="h-5 w-px bg-gray-300 dark:bg-gray-700"></span>
-                    <img src="{{ asset('storage/dkpti-dark.webp') }}" alt="Logo DKPTI"
+                    <img src="{{ asset('images/dkpti/dkpti-dark.webp') }}" alt="Logo DKPTI"
                         class="h-8 sm:h-9 w-auto object-contain dark:hidden" />
-                    <img src="{{ asset('storage/dkpti-light.webp') }}" alt="Logo DKPTI"
+                    <img src="{{ asset('images/dkpti/dkpti-light.webp') }}" alt="Logo DKPTI"
                         class="hidden dark:block h-8 sm:h-9 w-auto object-contain" />
                 </div>
 
@@ -123,7 +123,7 @@
             <!-- Sisi Kanan: Foto gm.webp dengan Layer Gradient & Teks -->
             <div class="relative hidden min-h-screen w-full lg:block lg:w-1/2 overflow-hidden select-none">
                 <!-- Background Image -->
-                <img src="{{ asset('storage/gm.webp') }}" alt="Griya Mahasiswa"
+                <img src="{{ asset('images/dkpti/gm.webp') }}" alt="Griya Mahasiswa"
                     class="absolute inset-0 h-full w-full object-cover object-center" />
 
                 <!-- Layer Gradient Hitam (bawah gelap, semakin ke atas semakin tipis) -->

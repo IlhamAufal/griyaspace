@@ -40,8 +40,4 @@
               :class="enabled ? 'text-brand-600 dark:text-brand-400' : 'text-gray-500 dark:text-gray-400'"
               x-text="enabled ? '{{ $activeLabel }}' : '{{ $inactiveLabel }}'"></span>
     </div>
-
-    @error($name)
-        <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-    @enderror
 </div>

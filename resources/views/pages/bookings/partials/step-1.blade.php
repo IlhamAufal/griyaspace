@@ -31,9 +31,6 @@
                         @endif
                     @endforeach
                 </x-common.select>
-                @error('user_id')
-                    <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-                @enderror
             @else
                 <div
                     class="h-11 w-full flex items-center justify-between rounded-lg border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-900/50 px-4 py-2.5 text-sm text-gray-800 dark:text-gray-200">
@@ -92,9 +89,6 @@
                     </option>
                 @endforeach
             </x-common.select>
-            @error('room_id')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.room_id" x-text="stepErrors.room_id" class="text-error-500 text-xs mt-1.5"
                 style="display:none;"></p>
 
@@ -109,9 +103,6 @@
                 placeholder="Contoh: Seminar Nasional Teknologi & AI 2026"
                 class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs"
                 required>
-            @error('activity_name')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.activity_name" x-text="stepErrors.activity_name" class="text-error-500 text-xs mt-1.5"
                 style="display:none;"></p>
         </div>
@@ -124,9 +115,6 @@
             <textarea name="purpose" x-model="purpose" rows="3"
                 placeholder="Jelaskan deskripsi dan tujuan singkat peminjaman ruangan (opsional)..."
                 class="w-full rounded-lg border border-gray-300 bg-transparent px-4 py-3 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs">{{ old('purpose') }}</textarea>
-            @error('purpose')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
         </div>
 
         {{-- Jumlah Peserta --}}
@@ -146,9 +134,6 @@
                     Jumlah peserta melebihi kapasitas ruangan (<span x-text="roomCapacity"></span> orang).
                 </p>
             </template>
-            @error('participant_count')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.participant_count" x-text="stepErrors.participant_count"
                 class="text-error-500 text-xs mt-1.5" style="display:none;"></p>
         </div>
@@ -162,9 +147,6 @@
                 value="{{ old('person_in_charge') }}" placeholder="Nama lengkap penanggung jawab"
                 class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs"
                 required>
-            @error('person_in_charge')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.person_in_charge" x-text="stepErrors.person_in_charge"
                 class="text-error-500 text-xs mt-1.5" style="display:none;"></p>
         </div>
@@ -180,9 +162,6 @@
                 value="{{ old('contact_phone') }}" placeholder="Contoh: 081234567890"
                 class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs"
                 required>
-            @error('contact_phone')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.contact_phone" x-text="stepErrors.contact_phone"
                 class="text-error-500 text-xs mt-1.5" style="display:none;"></p>
         </div>
@@ -204,9 +183,6 @@
                     <span class="text-gray-500 dark:text-gray-400" x-text="'(' + documentFileSize + ')'"></span>
                 </p>
             </template>
-            @error('document')
-                <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p>
-            @enderror
             <p x-show="stepErrors.document" x-text="stepErrors.document" class="text-error-500 text-xs mt-1.5"
                 style="display:none;"></p>
         </div>

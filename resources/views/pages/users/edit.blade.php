@@ -22,19 +22,16 @@
                     <div>
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Nama Lengkap <span class="text-error-500">*</span></label>
                         <input type="text" name="name" value="{{ old('name', $user->name) }}" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs" required>
-                        @error('name') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email <span class="text-error-500">*</span></label>
                         <input type="email" name="email" value="{{ old('email', $user->email) }}" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs" required>
-                        @error('email') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">No. Telepon / WhatsApp</label>
                         <input type="text" name="phone" value="{{ old('phone', $user->phone) }}" placeholder="08xxxxxxxxxx" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs">
-                        @error('phone') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -54,7 +51,6 @@
                                 <i class="fa-solid fa-circle-check"></i> <span>Minimal 1 huruf kapital (A-Z)</span>
                             </p>
                         </div>
-                        @error('password') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -81,7 +77,6 @@
                             <option value="{{ $role->id }}" {{ old('role_id', $user->role_id) == $role->id ? 'selected' : '' }}>{{ $role->name }}</option>
                             @endforeach
                         </x-common.select>
-                        @error('role_id') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -92,7 +87,6 @@
                             <option value="{{ $organization->id }}" {{ old('organization_id', $user->organization_id) == $organization->id ? 'selected' : '' }}>{{ $organization->name }}</option>
                             @endforeach
                         </x-common.select>
-                        @error('organization_id') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div class="md:col-span-2">

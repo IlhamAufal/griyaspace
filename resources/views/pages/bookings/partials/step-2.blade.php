@@ -235,9 +235,6 @@
                                 </label>
                                 <input type="text" name="start_time" x-model="startTime" required
                                     class="timepicker h-10 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-900 px-3 py-2 text-sm text-gray-800 dark:text-white focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 shadow-xs">
-                                @error('start_time')
-                                    <p class="text-error-500 text-[11px] mt-1">{{ $message }}</p>
-                                @enderror
                                 <p x-show="stepErrors.start_time" x-text="stepErrors.start_time" class="text-error-500 text-[11px] mt-1" style="display:none;"></p>
                             </div>
                             <div>
@@ -246,9 +243,6 @@
                                 </label>
                                 <input type="text" name="end_time" x-model="endTime" required
                                     class="timepicker h-10 w-full rounded-lg border border-gray-300 bg-white dark:bg-gray-900 px-3 py-2 text-sm text-gray-800 dark:text-white focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 shadow-xs">
-                                @error('end_time')
-                                    <p class="text-error-500 text-[11px] mt-1">{{ $message }}</p>
-                                @enderror
                                 <p x-show="stepErrors.end_time" x-text="stepErrors.end_time" class="text-error-500 text-[11px] mt-1" style="display:none;"></p>
                             </div>
                         </div>

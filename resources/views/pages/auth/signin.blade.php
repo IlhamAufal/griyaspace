@@ -59,16 +59,6 @@
                             Masukkan email dan password Anda untuk masuk.
                         </p>
 
-                        @if ($errors->any())
-                            <div class="mt-5 rounded-xl bg-error-50 p-4 text-sm text-error-600 dark:bg-error-900/20 dark:text-error-400 border border-error-200 dark:border-error-800">
-                                <ul class="list-disc list-inside space-y-1">
-                                    @foreach ($errors->all() as $error)
-                                        <li>{{ $error }}</li>
-                                    @endforeach
-                                </ul>
-                            </div>
-                        @endif
-
                         <form method="POST" action="{{ route('login') }}" class="mt-6">
                             @csrf
                             <div class="space-y-4">

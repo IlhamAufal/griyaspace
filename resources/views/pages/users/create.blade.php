@@ -21,13 +21,11 @@
                     <div>
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Nama Lengkap <span class="text-error-500">*</span></label>
                         <input type="text" name="name" value="{{ old('name') }}" placeholder="Masukkan nama lengkap" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs" required>
-                        @error('name') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email <span class="text-error-500">*</span></label>
                         <input type="email" name="email" value="{{ old('email') }}" placeholder="user@ums.ac.id" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs" required>
-                        @error('email') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -40,14 +38,13 @@
                             </span>
                         </div>
                         <div id="password-requirements" class="mt-2.5 space-y-1">
-                            <p id="req-length" class="text-xs flex items-center gap-1.5 text-gray-500">
+                            <p id="req-length" class="text-xs flex items-center gap-1.5 text-gray-500 dark:text-gray-400">
                                 <i class="fa-solid fa-circle-check"></i> <span>Minimal 8 karakter</span>
                             </p>
-                            <p id="req-uppercase" class="text-xs flex items-center gap-1.5 text-gray-500">
+                            <p id="req-uppercase" class="text-xs flex items-center gap-1.5 text-gray-500 dark:text-gray-400">
                                 <i class="fa-solid fa-circle-check"></i> <span>Minimal 1 huruf kapital (A-Z)</span>
                             </p>
                         </div>
-                        @error('password') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -60,7 +57,7 @@
                             </span>
                         </div>
                         <div class="mt-2.5">
-                            <p id="req-match" class="text-xs flex items-center gap-1.5 text-gray-500">
+                            <p id="req-match" class="text-xs flex items-center gap-1.5 text-gray-500 dark:text-gray-400">
                                 <i class="fa-solid fa-circle-check"></i> <span>Password cocok</span>
                             </p>
                         </div>
@@ -74,7 +71,6 @@
                             <option value="{{ $role->id }}" {{ old('role_id') == $role->id ? 'selected' : '' }}>{{ $role->name }}</option>
                             @endforeach
                         </x-common.select>
-                        @error('role_id') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div>
@@ -85,13 +81,11 @@
                             <option value="{{ $organization->id }}" {{ old('organization_id') == $organization->id ? 'selected' : '' }}>{{ $organization->name }}</option>
                             @endforeach
                         </x-common.select>
-                        @error('organization_id') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
 
                     <div class="md:col-span-2">
                         <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">No. Telepon / WhatsApp</label>
                         <input type="text" name="phone" value="{{ old('phone') }}" placeholder="08xxxxxxxxxx" class="h-11 w-full rounded-lg border border-gray-300 bg-transparent px-4 py-2.5 text-sm text-gray-800 placeholder:text-gray-500 focus:border-brand-300 focus:ring-3 focus:ring-brand-500/10 focus:outline-hidden dark:border-gray-700 dark:bg-gray-900 dark:text-white/90 dark:placeholder:text-gray-400 shadow-theme-xs">
-                        @error('phone') <p class="text-error-500 text-xs mt-1.5">{{ $message }}</p> @enderror
                     </div>
                 </div>
 
@@ -126,9 +120,9 @@
         const hasUpper = /[A-Z]/.test(val);
         const isMatch = val.length > 0 && val === confirm;
 
-        reqLength.className = 'text-xs flex items-center gap-1 ' + (hasLength ? 'text-success-600' : 'text-error-500');
-        reqUppercase.className = 'text-xs flex items-center gap-1 ' + (hasUpper ? 'text-success-600' : 'text-error-500');
-        reqMatch.className = 'text-xs flex items-center gap-1 ' + (isMatch ? 'text-success-600' : 'text-error-500');
+        reqLength.className = 'text-xs flex items-center gap-1.5 ' + (hasLength ? 'text-success-600 dark:text-success-400' : 'text-error-500 dark:text-error-400');
+        reqUppercase.className = 'text-xs flex items-center gap-1.5 ' + (hasUpper ? 'text-success-600 dark:text-success-400' : 'text-error-500 dark:text-error-400');
+        reqMatch.className = 'text-xs flex items-center gap-1.5 ' + (isMatch ? 'text-success-600 dark:text-success-400' : 'text-error-500 dark:text-error-400');
     }
 
     passwordInput.addEventListener('input', function() {

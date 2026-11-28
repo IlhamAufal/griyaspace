@@ -43,10 +43,8 @@
                     <img src="{{ asset('images/dkpti/logo_text.webp') }}" alt="Logo UMS"
                         class="h-8 sm:h-9 w-auto object-contain" />
                     <span class="h-5 w-px bg-gray-300 dark:bg-gray-700"></span>
-                    <img src="{{ asset('images/dkpti/dkpti-dark.webp') }}" alt="Logo DKPTI"
-                        class="h-8 sm:h-9 w-auto object-contain dark:hidden" />
-                    <img src="{{ asset('images/dkpti/dkpti-light.webp') }}" alt="Logo DKPTI"
-                        class="hidden dark:block h-8 sm:h-9 w-auto object-contain" />
+                    <img src="{{ asset('images/dkpti/logo_text_dkpti.svg') }}" alt="Logo DKPTI"
+                        class="h-8 sm:h-9 w-auto object-contain" />
                 </div>
 
                 <!-- Blok Form Terpusat Vertikal, Lebar Terbatas -->

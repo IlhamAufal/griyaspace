@@ -44,7 +44,7 @@
                         class="h-8 sm:h-9 w-auto object-contain" />
                     <span class="h-5 w-px bg-gray-300 dark:bg-gray-700"></span>
                     <img src="{{ asset('images/dkpti/logo_text_dkpti.svg') }}" alt="Logo DKPTI"
-                        class="h-8 sm:h-9 w-auto object-contain" />
+                        class="h-4 sm:h-[18px] w-auto object-contain" />
                 </div>
 
                 <!-- Blok Form Terpusat Vertikal, Lebar Terbatas -->
